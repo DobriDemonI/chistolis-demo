@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Премиум-клининг квартир и домов. Фиксированная цена, выезд в день заказа, эко-средства. Гарантия качества." />
+    <meta name="robots" content="noindex" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧹</text></svg>" />
+  <title>Чистолис: уборка квартир и домов (демо)</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link rel="stylesheet" href="vendor/fonts/fonts.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">
+        <i class="fa-solid fa-broom"></i>
+        <span>Чисто<strong>лис</strong></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#advantages">Преимущества</a>
+        <a href="#services">Услуги</a>
+        <a href="#how">Как это работает</a>
+        <a href="#contact" class="nav__order">Оставить заявку</a>
+      </nav>
+      <div class="header__actions">
+        <a href="#contact" class="btn btn--outline btn--sm">Оставить заявку</a>
+        <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="nav" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== BLOCK 1 — HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="container hero__inner">
+      <div class="hero__content fade-up">
+        <div class="hero__badge">
+          <i class="fa-solid fa-leaf"></i> Мягкие средства · Выезд в день заказа
+        </div>
+        <h1 class="hero__title">
+          Чисто.<br />Быстро.<br /><span class="accent">Без забот.</span>
+        </h1>
+        <p class="hero__subtitle">
+          Профессиональная уборка квартир и домов: выезд в день заказа,
+          фиксированная цена и гарантия результата.
+        </p>
+        <ul class="hero__checks">
+          <li><i class="fa-solid fa-circle-check"></i> Фиксированная цена без сюрпризов</li>
+          <li><i class="fa-solid fa-circle-check"></i> Проверенные клинеры</li>
+          <li><i class="fa-solid fa-circle-check"></i> Гарантия переделки</li>
+        </ul>
+        <div class="hero__cta">
+          <a href="#contact" class="btn btn--primary btn--lg">
+            Заказать уборку <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#services" class="btn btn--ghost btn--lg">Смотреть услуги</a>
+        </div>
+      </div>
+
+      <!-- Before / After Slider -->
+      <div class="hero__visual fade-up delay-2">
+        <div class="before-after" id="beforeAfter">
+          <img class="before-after__img" src="img/kitchen.webp" alt="Светлая кухня после уборки" />
+          <img class="before-after__img before-after__img--before" src="img/kitchen.webp" alt="" />
+          <span class="before-after__label after-label">После</span>
+          <span class="before-after__label before-label">До</span>
+          <div class="before-after__handle"><i class="fa-solid fa-left-right"></i></div>
+          <input class="before-after__range" id="baRange" type="range" min="0" max="100" value="50" aria-label="Сравнить кухню до и после уборки" />
+        </div>
+        <p class="before-after__hint">
+          <i class="fa-solid fa-arrows-left-right"></i> Перетащите, чтобы сравнить
+        </p>
+      </div>
+    </div>
+
+    <!-- Decorative blobs -->
+    <div class="hero__blob hero__blob--1"></div>
+    <div class="hero__blob hero__blob--2"></div>
+  </section>
+
+  <!-- ========== BLOCK 2 — ADVANTAGES ========== -->
+  <section class="advantages section" id="advantages">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="section-tag">Почему выбирают нас</span>
+        <h2>5 причин довериться Чистолис</h2>
+        <p>Мы продумали каждую деталь, чтобы уборка прошла без стресса.</p>
+      </div>
+
+      <div class="advantages__grid">
+
+        <div class="adv-card fade-up delay-1">
+          <div class="adv-card__icon" style="--icon-color:#14B8A6">
+            <i class="fa-solid fa-tag"></i>
+          </div>
+          <h3>Фиксированная цена</h3>
+          <p>Называем стоимость до начала работы. Никаких скрытых доплат и неожиданных счетов.</p>
+        </div>
+
+        <div class="adv-card fade-up delay-2">
+          <div class="adv-card__icon" style="--icon-color:#3B82F6">
+            <i class="fa-solid fa-bolt"></i>
+          </div>
+          <h3>Выезд в день заказа</h3>
+          <p>Приедем уже сегодня. Работаем без выходных, в удобное для вас время.</p>
+        </div>
+
+        <div class="adv-card fade-up delay-3">
+          <div class="adv-card__icon" style="--icon-color:#22C55E">
+            <i class="fa-solid fa-leaf"></i>
+          </div>
+          <h3>Эко-средства</h3>
+          <p>Подбираем мягкие средства с учётом детей, домашних животных и ваших пожеланий.</p>
+        </div>
+
+        <div class="adv-card fade-up delay-1">
+          <div class="adv-card__icon" style="--icon-color:#F59E0B">
+            <i class="fa-solid fa-user-shield"></i>
+          </div>
+          <h3>Проверенные клинеры</h3>
+          <p>Каждый сотрудник прошёл проверку, обучение и несёт материальную ответственность.</p>
+        </div>
+
+        <div class="adv-card fade-up delay-2">
+          <div class="adv-card__icon" style="--icon-color:#EF4444">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h3>Гарантия переделки</h3>
+          <p>Не понравился результат? Вернёмся и переделаем бесплатно в течение 24 часов.</p>
+        </div>
+
+        <div class="adv-card adv-card--highlight fade-up delay-3">
+          <div class="adv-card__quote">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="adv-card__review">«Заказала генеральную уборку, приехали через 3 часа. Квартира сверкает!»</p>
+          <span class="adv-card__author">Мария, пример отзыва</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOCK 3 — SERVICES ========== -->
+  <section class="services section section--alt" id="services">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="section-tag">Что мы делаем</span>
+        <h2>Виды уборки</h2>
+        <p>Выберите подходящий вариант или опишите свою задачу в заявке.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <div class="srv-card fade-up delay-1">
+          <div class="srv-card__img">
+            <img
+              src="img/general.webp"
+              alt="Мытьё окон во время генеральной уборки"
+            />
+            <span class="srv-card__badge">Популярно</span>
+          </div>
+          <div class="srv-card__body">
+            <div class="srv-card__icon"><i class="fa-solid fa-broom"></i></div>
+            <h3>Генеральная уборка</h3>
+            <p>Полная мойка всей квартиры: мебель, техника, сантехника, окна изнутри, труднодоступные места.</p>
+            <ul class="srv-card__list">
+              <li><i class="fa-solid fa-check"></i> Мытьё окон изнутри</li>
+              <li><i class="fa-solid fa-check"></i> Чистка духовки и холодильника</li>
+              <li><i class="fa-solid fa-check"></i> Уборка балкона</li>
+            </ul>
+            <div class="srv-card__footer">
+              <span class="srv-card__price">от 3 500 ₽</span>
+              <a href="#contact" class="btn btn--primary btn--sm">Заказать</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="srv-card fade-up delay-2">
+          <div class="srv-card__img">
+            <img
+              src="img/regular.webp"
+              alt="Пылесос собирает конфетти с ковра"
+            />
+          </div>
+          <div class="srv-card__body">
+            <div class="srv-card__icon"><i class="fa-solid fa-rotate"></i></div>
+            <h3>Регулярная уборка</h3>
+            <p>Еженедельное или ежемесячное поддержание чистоты. Один клинер, которого вы уже знаете.</p>
+            <ul class="srv-card__list">
+              <li><i class="fa-solid fa-check"></i> Влажная и сухая уборка</li>
+              <li><i class="fa-solid fa-check"></i> Мытьё сантехники</li>
+              <li><i class="fa-solid fa-check"></i> Пылесос и швабра</li>
+            </ul>
+            <div class="srv-card__footer">
+              <span class="srv-card__price">от 1 800 ₽</span>
+              <a href="#contact" class="btn btn--primary btn--sm">Заказать</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="srv-card fade-up delay-3">
+          <div class="srv-card__img">
+            <img
+              src="img/repair.webp"
+              alt="Руки в защитных перчатках"
+            />
+          </div>
+          <div class="srv-card__body">
+            <div class="srv-card__icon"><i class="fa-solid fa-hard-hat"></i></div>
+            <h3>После ремонта</h3>
+            <p>Уберём строительную пыль, цементные разводы, краску, остатки шпаклёвки и скотча.</p>
+            <ul class="srv-card__list">
+              <li><i class="fa-solid fa-check"></i> Удаление пыли со всех поверхностей</li>
+              <li><i class="fa-solid fa-check"></i> Мойка окон после монтажа</li>
+              <li><i class="fa-solid fa-check"></i> Промышленный пылесос</li>
+            </ul>
+            <div class="srv-card__footer">
+              <span class="srv-card__price">от 5 000 ₽</span>
+              <a href="#contact" class="btn btn--primary btn--sm">Заказать</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="srv-card fade-up delay-1">
+          <div class="srv-card__img">
+            <img
+              src="img/express.webp"
+              alt="Рука в перчатке держит средство для уборки"
+            />
+            <span class="srv-card__badge srv-card__badge--fast">Быстро</span>
+          </div>
+          <div class="srv-card__body">
+            <div class="srv-card__icon"><i class="fa-solid fa-clock"></i></div>
+            <h3>Экспресс-уборка</h3>
+            <p>За 1–2 часа приведём в порядок самое важное. Идеально перед приходом гостей.</p>
+            <ul class="srv-card__list">
+              <li><i class="fa-solid fa-check"></i> Уборка кухни и санузла</li>
+              <li><i class="fa-solid fa-check"></i> Пылесос + швабра</li>
+              <li><i class="fa-solid fa-check"></i> Вынос мусора</li>
+            </ul>
+            <div class="srv-card__footer">
+              <span class="srv-card__price">от 1 200 ₽</span>
+              <a href="#contact" class="btn btn--primary btn--sm">Заказать</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOCK 4 — HOW IT WORKS ========== -->
+  <section class="how section" id="how">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="section-tag">Просто и понятно</span>
+        <h2>Как проходит уборка</h2>
+        <p>4 шага от заявки до результата, без лишних звонков.</p>
+      </div>
+
+      <div class="how__steps">
+
+        <div class="step fade-up delay-1">
+          <div class="step__num">01</div>
+          <div class="step__icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h3>Оставьте заявку</h3>
+          <p>Заполните форму. Уточним объём и время за 2 минуты.</p>
+        </div>
+
+        <div class="step__arrow fade-up delay-1"><i class="fa-solid fa-chevron-right"></i></div>
+
+        <div class="step fade-up delay-2">
+          <div class="step__num">02</div>
+          <div class="step__icon"><i class="fa-solid fa-calculator"></i></div>
+          <h3>Фиксируем цену</h3>
+          <p>Называем точную стоимость сразу. Никаких «посмотрим на месте».</p>
+        </div>
+
+        <div class="step__arrow fade-up delay-2"><i class="fa-solid fa-chevron-right"></i></div>
+
+        <div class="step fade-up delay-3">
+          <div class="step__num">03</div>
+          <div class="step__icon"><i class="fa-solid fa-broom"></i></div>
+          <h3>Приезжаем и убираем</h3>
+          <p>Клинер приедет в назначенное время со всем оборудованием и химией.</p>
+        </div>
+
+        <div class="step__arrow fade-up delay-3"><i class="fa-solid fa-chevron-right"></i></div>
+
+        <div class="step fade-up delay-4">
+          <div class="step__num">04</div>
+          <div class="step__icon"><i class="fa-solid fa-circle-check"></i></div>
+          <h3>Принимаете результат</h3>
+          <p>Проверяете чистоту. Если что-то не понравится, переделаем бесплатно в течение 24 часов.</p>
+        </div>
+
+      </div>
+
+      <div class="how__image fade-up">
+        <img
+          src="img/room.webp"
+          alt="Светлая гостиная с большим диваном"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOCK 5 — CTA + FORM ========== -->
+  <section class="contact section section--alt" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="contact__info fade-up">
+          <span class="section-tag">Первый шаг</span>
+          <h2>Закажите уборку прямо сейчас</h2>
+          <p>Оставьте заявку. Перезвоним в течение 10 минут и согласуем все детали.</p>
+
+          <ul class="contact__perks">
+            <li><i class="fa-solid fa-clock"></i> Ответ за 10 минут</li>
+            <li><i class="fa-solid fa-calendar-check"></i> Выезд в день заказа</li>
+            <li><i class="fa-solid fa-rotate-left"></i> Переделаем, если что-то не так</li>
+          </ul>
+        </div>
+
+        <form class="contact__form fade-up delay-2" id="contactForm" novalidate>
+          <h3>Заявка на уборку</h3>
+
+          <div class="form-group">
+            <label for="name">Ваше имя *</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Например, Мария"
+              autocomplete="given-name"
+              aria-describedby="nameError"
+              required
+            />
+            <span class="form-error" id="nameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Телефон *</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+7 (___) ___-__-__"
+              autocomplete="tel"
+              aria-describedby="phoneError"
+              required
+            />
+            <span class="form-error" id="phoneError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="service">Тип уборки</label>
+            <select id="service" name="service">
+              <option value="">Выберите услугу</option>
+              <option value="general">Генеральная уборка</option>
+              <option value="regular">Регулярная уборка</option>
+              <option value="repair">После ремонта</option>
+              <option value="express">Экспресс-уборка</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="area">Площадь (м²)</label>
+            <input
+              type="number"
+              id="area"
+              name="area"
+              placeholder="Например, 55"
+              min="10"
+              max="1000"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="comment">Комментарий</label>
+            <textarea
+              id="comment"
+              name="comment"
+              placeholder="Укажите адрес или пожелания..."
+              rows="3"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full btn--lg" id="submitBtn">
+            <span>Отправить заявку</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+
+          <p class="form-privacy">
+            Это демо: данные никуда не отправляются и не сохраняются
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo logo--white">
+        <i class="fa-solid fa-broom"></i>
+        <span>Чисто<strong>лис</strong></span>
+      </a>
+      <nav class="footer__nav">
+        <a href="#advantages">Преимущества</a>
+        <a href="#services">Услуги</a>
+        <a href="#how">Как работаем</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <p class="footer__copy">Демо-проект для портфолио. Компания, цены и отзыв вымышленные. Фото: Unsplash.</p>
+    </div>
+  </footer>
+
+  <!-- Success Toast -->
+  <div class="toast" id="toast" role="status">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastText"></span>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
